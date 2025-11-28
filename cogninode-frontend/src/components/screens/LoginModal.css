@@ -1,0 +1,46 @@
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.login-form__error {
+    padding: var(--spacing-md);
+    background-color: var(--color-error-light);
+    color: var(--color-error);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    text-align: center;
+}
+
+.login-form__submit {
+    width: 100%;
+    margin-top: var(--spacing-md);
+}
+
+.login-form__demo {
+    margin-top: var(--spacing-lg);
+    padding: var(--spacing-md);
+    background-color: var(--color-info-light);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--color-info);
+}
+
+.login-form__demo-title {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-sm);
+}
+
+.login-form__demo-creds {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.login-form__demo-creds strong {
+    color: var(--color-text);
+}
