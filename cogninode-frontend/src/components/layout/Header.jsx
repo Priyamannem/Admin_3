@@ -15,27 +15,11 @@ const Header = () => {
     return (
         <header className="header">
             <div className="header__left">
-                <h1 className="header__title">Cogninode</h1>
-            </div>
-
-            <div className="header__center">
-                <div className="header__search">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                        <path
-                            d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM18 18l-4.35-4.35"
-                            stroke="currentColor"
-                            strokeWidth="2"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                        />
-                    </svg>
-                    <input
-                        type="text"
-                        placeholder="Search..."
-                        className="header__search-input"
-                        aria-label="Search"
-                    />
-                </div>
+                <img src="/logo512.png" alt="CogniNode Logo" className="header__logo-circle" />
+                <h1 className="header__title">
+                    <span className="header__title--cogni">Cogni</span><span className="header__title--node">Node</span>
+                    <span className="header__title--tech"> Technologies</span>
+                </h1>
             </div>
 
             <div className="header__right">

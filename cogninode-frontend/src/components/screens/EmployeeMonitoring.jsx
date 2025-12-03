@@ -152,7 +152,7 @@ const EmployeeMonitoring = () => {
             </div>
 
             {/* Attendance Table */}
-            <Card>
+            <Card className="monitoring__table-card">
                 <h3 className="monitoring__table-title">Today's Attendance</h3>
                 <Table columns={columns} data={todayAttendance} emptyMessage="No attendance records for today" />
             </Card>

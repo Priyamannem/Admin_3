@@ -1,8 +1,13 @@
+/* ==============================
+   CARD COMPONENT STYLES
+   ============================== */
+
 .card {
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
     border-radius: var(--radius-lg);
     transition: all var(--transition-base);
+    box-shadow: 0 2px 8px rgba(19, 27, 38, 0.08);
 }
 
 /* Padding */
@@ -28,17 +33,18 @@
 }
 
 .card--elevation-small {
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 2px 4px rgba(19, 27, 38, 0.06);
 }
 
 .card--elevation-medium {
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 4px 12px rgba(19, 27, 38, 0.1);
 }
 
 .card--elevation-large {
-    box-shadow: var(--shadow-lg);
+    box-shadow: 0 8px 24px rgba(19, 27, 38, 0.15);
 }
 
 .card:hover {
-    border-color: var(--color-border-hover);
+    border-color: #131b26;
+    box-shadow: 0 4px 16px rgba(19, 27, 38, 0.12);
 }

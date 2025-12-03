@@ -1,82 +1,181 @@
-.monitoring__title {
-    font-size: var(--font-size-2xl);
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-text);
-    margin-bottom: var(--spacing-lg);
+/* ========================================
+   EMPLOYEE MONITORING - DASHBOARD STYLES
+   Cards Dark Navy + White Content Theme
+   ======================================== */
+
+.monitoring {
+    width: 100%;
+    background-color: #f4f6f9;
+    /* light background for contrast */
+    min-height: 100vh;
+    padding: var(--spacing-xl) 0;
 }
 
+/* Page Title */
+.monitoring__title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: #131b26;
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+}
+
+/* Stats Grid Layout */
 .monitoring__stats {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: var(--spacing-lg);
-    margin-bottom: var(--spacing-xl);
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-2xl);
 }
 
+/* Stats Card - DARK NAVY BACKGROUND */
 .monitoring__stat-card {
     display: flex;
     align-items: center;
     gap: var(--spacing-lg);
+    background: #ffffff;
+    /* NAVY BLUE */
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-xl);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    box-shadow: 0 4px 12px rgba(19, 27, 38, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border 0.25s ease;
 }
 
+.monitoring__stat-card:hover {
+    transform: translateY(-4px);
+    border-color: white;
+    box-shadow: 0 10px 22px rgba(19, 27, 38, 0.35);
+}
+
+/* Stat Icon */
 .monitoring__stat-icon {
-    width: 56px;
-    height: 56px;
+    width: 64px;
+    height: 64px;
     border-radius: var(--radius-xl);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+    font-size: var(--font-size-2xl);
 }
 
+/* Icon color variants with bright backgrounds */
 .monitoring__stat-icon--primary {
-    background-color: var(--color-primary-light);
-    color: var(--color-primary);
+    background-color: white;
+    color: #222f42;
 }
 
 .monitoring__stat-icon--success {
-    background-color: var(--color-success-light);
-    color: var(--color-success);
+    background-color: #44c785;
+    color: rgb(250, 250, 250);
 }
 
 .monitoring__stat-icon--error {
-    background-color: var(--color-error-light);
-    color: var(--color-error);
+    background-color: #d9534f;
+    color: rgb(255, 253, 253);
 }
 
 .monitoring__stat-icon--info {
-    background-color: var(--color-info-light);
-    color: var(--color-info);
+    background-color: #3aa0ff;
+    color: white;
 }
 
+/* Label + Value */
 .monitoring__stat-content {
     flex: 1;
 }
 
 .monitoring__stat-label {
     font-size: var(--font-size-sm);
-    color: var(--color-text-secondary);
+    color: #333232;
     margin-bottom: var(--spacing-xs);
 }
 
 .monitoring__stat-value {
     font-size: var(--font-size-3xl);
     font-weight: var(--font-weight-bold);
-    color: var(--color-text);
+    color: #333232;
 }
 
+/* Table Title */
 .monitoring__table-title {
-    font-size: var(--font-size-lg);
+    font-size: var(--font-size-xl);
     font-weight: var(--font-weight-semibold);
-    color: var(--color-text);
+    color: #131b26;
     margin-bottom: var(--spacing-lg);
 }
 
-.monitoring__actions {
-    display: flex;
-    gap: var(--spacing-sm);
-    flex-wrap: wrap;
+/* ==========================
+   TABLE STYLES
+   ========================== */
+.monitoring__table-card {
+    background-color: #ffffff;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 4px 12px rgba(19, 27, 38, 0.1);
+    padding: var(--spacing-xl);
+    overflow: hidden;
 }
 
+/* Table Header Styling */
+.monitoring__table-card .table__head {
+    background-color: #131b26;
+    /* Navy Blue Header */
+}
+
+.monitoring__table-card .table__header {
+    color: #ffffff;
+    font-weight: var(--font-weight-semibold);
+    padding: var(--spacing-md);
+    text-transform: uppercase;
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.05em;
+}
+
+/* Table Body Styling */
+.monitoring__table-card .table__row {
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.2s ease;
+}
+
+.monitoring__table-card .table__row:hover {
+    background-color: #f8f9fa;
+}
+
+.monitoring__table-card .table__cell {
+    padding: var(--spacing-md);
+    color: #333232;
+    font-size: var(--font-size-sm);
+}
+
+/* Action Buttons */
+.monitoring__actions {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+    margin-bottom: var(--spacing-xl);
+}
+
+.monitoring__actions button {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    background-color: #131b26;
+    color: white;
+    border: 2px solid #131b26;
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 3px 10px rgba(19, 27, 38, 0.30);
+}
+
+.monitoring__actions button:hover {
+    background-color: white;
+    color: #131b26;
+    transform: translateY(-3px);
+}
+
+/* Responsive */
 @media (max-width: 768px) {
     .monitoring__stats {
         grid-template-columns: 1fr;

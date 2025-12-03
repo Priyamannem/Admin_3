@@ -1,3 +1,7 @@
+/* ==============================
+   ADD EMPLOYEE PAGE STYLES
+   ============================== */
+
 .add-employee__title {
     font-size: var(--font-size-2xl);
     font-weight: var(--font-weight-semibold);
@@ -21,4 +25,30 @@
     .add-employee__form-grid {
         grid-template-columns: 1fr;
     }
+}
+
+/* ==============================
+   CREATE EMPLOYEE BUTTON STYLES
+   ============================== */
+
+.add-employee__submit {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-bold);
+    background-color: #131b26;
+    /* Navy Blue */
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: 0.25s ease;
+    text-align: center;
+}
+
+.add-employee__submit:hover {
+    background-color: #1f2a38;
+    /* Lighter Navy */
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 10px rgba(19, 27, 38, 0.4);
 }

@@ -55,7 +55,7 @@ const LeaveRequests = () => {
                 <div className="leave-requests__actions">
                     {row.status === 'Pending' && (
                         <>
-                            <Button size="small" variant="primary" onClick={() => handleAction('approve', row)}>
+                            <Button size="small" variant="success" onClick={() => handleAction('approve', row)}>
                                 Accept
                             </Button>
                             <Button size="small" variant="danger" onClick={() => handleAction('decline', row)}>

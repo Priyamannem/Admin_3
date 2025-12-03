@@ -174,7 +174,7 @@ const AddEmployee = () => {
                         />
                     </div>
 
-                    <Button type="submit" variant="primary" size="large" loading={loading}>
+                    <Button type="submit" variant="primary" size="large" loading={loading} className="add-employee__submit">
                         Create Employee
                     </Button>
                 </form>

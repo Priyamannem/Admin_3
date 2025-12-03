@@ -1,3 +1,7 @@
+/* ==========================
+   SIDEBAR - NAVY BLUE THEME
+   ========================== */
+
 .sidebar-overlay {
     display: none;
 }
@@ -5,49 +9,48 @@
 .sidebar {
     width: var(--sidebar-width);
     height: calc(100vh - var(--header-height));
-    background-color: var(--color-surface);
-    border-right: 1px solid var(--color-border);
+    background-color: #131b26;
+    /* NAVY BLUE */
+    border-right: 1px solid #0d1118;
     display: flex;
     flex-direction: column;
-    transition: width var(--transition-base);
+    transition: width 0.25s ease;
     position: sticky;
     top: var(--header-height);
     overflow: hidden;
+    color: #ffffff;
 }
 
 .sidebar--collapsed {
     width: var(--sidebar-collapsed-width);
 }
 
+/* Toggle Button */
 .sidebar__toggle {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
     padding: var(--spacing-md);
-    background: none;
+    background: rgba(255, 255, 255, 0.12);
     border: none;
-    border-bottom: 1px solid var(--color-border);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
     cursor: pointer;
-    color: var(--color-text-secondary);
-    transition: all var(--transition-fast);
+    color: #ffffff;
+    transition: 0.25s ease;
 }
 
 .sidebar__toggle:hover {
-    background-color: var(--color-surface-hover);
-    color: var(--color-text);
+    background-color: rgba(255, 255, 255, 0.2);
 }
 
-.sidebar__toggle--mobile {
-    display: none;
-}
-
+/* Desktop Toggle */
 .sidebar__toggle--desktop {
     margin-top: auto;
-    border-top: 1px solid var(--color-border);
-    border-bottom: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
+/* Navigation Section */
 .sidebar__nav {
     flex: 1;
     display: flex;
@@ -62,39 +65,38 @@
     align-items: center;
     gap: var(--spacing-md);
     padding: var(--spacing-md);
-    background: none;
-    border: none;
     border-radius: var(--radius-md);
     cursor: pointer;
-    color: var(--color-text);
     font-size: var(--font-size-sm);
-    font-weight: var(--font-weight-medium);
-    text-align: left;
-    transition: all var(--transition-fast);
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.2s ease-in-out;
     white-space: nowrap;
 }
 
 .sidebar__item:hover {
-    background-color: var(--color-surface-hover);
+    background-color: rgba(255, 255, 255, 0.18);
 }
 
+/* Active item */
 .sidebar__item--active {
-    background-color: var(--color-primary-light);
-    color: var(--color-primary);
+    background-color: #1f2a38;
+    color: #4da6ff;
+    /* highlight blue */
+    font-weight: 600;
 }
 
-.sidebar__icon {
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Icons */
+.sidebar__icon svg {
+    color: #c7633b;
     width: 20px;
     height: 20px;
 }
 
+/* Item label */
 .sidebar__label {
     opacity: 1;
-    transition: opacity var(--transition-fast);
+    transition: opacity 0.2s ease;
 }
 
 .sidebar--collapsed .sidebar__label {
@@ -107,7 +109,9 @@
     justify-content: center;
 }
 
-/* Mobile Styles */
+/* ==========================
+   MOBILE SIDEBAR
+   ========================== */
 @media (max-width: 768px) {
     .sidebar-overlay {
         display: block;
@@ -116,32 +120,23 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background-color: rgba(0, 0, 0, 0.5);
-        z-index: var(--z-modal-backdrop);
-        animation: fadeIn var(--transition-fast);
+        background-color: rgba(0, 0, 0, 0.55);
+        z-index: 90;
+        animation: fadeIn 0.25s;
     }
 
     .sidebar {
         position: fixed;
         top: var(--header-height);
         left: 0;
-        z-index: var(--z-modal);
+        z-index: 999;
         transform: translateX(0);
-        transition: transform var(--transition-base);
+        transition: transform 0.3s ease;
     }
 
     .sidebar--collapsed {
         transform: translateX(-100%);
         width: var(--sidebar-width);
-    }
-
-    .sidebar--collapsed .sidebar__label {
-        opacity: 1;
-        width: auto;
-    }
-
-    .sidebar--collapsed .sidebar__item {
-        justify-content: flex-start;
     }
 
     .sidebar__toggle--mobile {
